@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@github-stats/remotion": "workspace:*",
-    "@hono/node-server": "^1.13.7",
+    "@hono/node-server": "^1.19.10",
     "@hono/zod-openapi": "^0.18.4",
     "@hono/zod-validator": "^0.4.2",
     "@octokit/app": "^15.1.1",
